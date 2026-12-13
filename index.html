@@ -1,0 +1,1026 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Waqar Ul Hassan">
+    <meta name="description" content="Professional portfolio of Waqar Ul Hassan - IT Graduate, E-commerce Operations, Noon Food Platform Management, MIS and Administration.">
+
+    <title>Waqar Ul Hassan | E-commerce & Operations Professional</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --bg: #0b1220;
+            --surface: #111c2e;
+            --surface-light: #17243a;
+            --primary: #38bdf8;
+            --text: #e8edf5;
+            --muted: #a1afc3;
+            --border: #26364c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(16, 26, 43, 0.96);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .nav-links a {
+            transition: .3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            padding: 110px 0;
+            background:
+                radial-gradient(
+                    circle at 85% 20%,
+                    #173e60 0%,
+                    transparent 40%
+                ),
+                var(--bg);
+        }
+
+        .availability {
+            display: inline-block;
+            padding: 7px 15px;
+            border: 1px solid #28516c;
+            border-radius: 30px;
+            color: #8dd9fa;
+            font-size: 12px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 70px);
+            line-height: 1.15;
+            letter-spacing: -3px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero h3 {
+            font-size: 19px;
+            color: #c2d0e1;
+            margin-bottom: 22px;
+            font-weight: 500;
+        }
+
+        .hero p {
+            max-width: 700px;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 32px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 24px;
+            background: #0284c7;
+            border: 1px solid #0284c7;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border-color: var(--border);
+        }
+
+        /* COMMON SECTION */
+
+        section {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .section-label {
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin: 10px 0 30px;
+            letter-spacing: -1px;
+        }
+
+        .description {
+            color: var(--muted);
+            max-width: 900px;
+            font-size: 15px;
+        }
+
+        /* GRID & CARDS */
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 26px;
+            transition: .3s;
+        }
+
+        .card:hover {
+            border-color: var(--primary);
+            transform: translateY(-4px);
+        }
+
+        .card h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--white);
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .date {
+            color: var(--primary);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .card ul {
+            padding-left: 19px;
+            margin-top: 15px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .card li {
+            margin-bottom: 9px;
+            padding-left: 3px;
+        }
+
+        /* SKILLS */
+
+        .skill-category {
+            margin-bottom: 25px;
+        }
+
+        .skill-category h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tags span {
+            background: #19334b;
+            border: 1px solid #28506c;
+            color: #9bdcfb;
+            padding: 9px 15px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* EXPERIENCE HIGHLIGHT */
+
+        .highlight {
+            border-left: 3px solid var(--primary);
+        }
+
+        /* EDUCATION */
+
+        .education-card {
+            position: relative;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            text-align: center;
+            background: #101c2e;
+        }
+
+        .contact p {
+            color: var(--muted);
+            margin: 12px 0;
+        }
+
+        .contact-details {
+            margin-top: 30px;
+            line-height: 2.5;
+            font-size: 14px;
+        }
+
+        .contact-details a:hover {
+            color: var(--primary);
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            color: #8191a8;
+            font-size: 12px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 768px) {
+
+            .container {
+                width: 90%;
+            }
+
+            .navbar {
+                flex-direction: column;
+                padding: 15px 0;
+                gap: 12px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+                font-size: 11px;
+            }
+
+            .hero {
+                padding: 75px 0;
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .section-title {
+                font-size: 27px;
+            }
+        }
+
+        @media(max-width: 400px) {
+
+            .hero h1 {
+                font-size: 37px;
+            }
+
+            .nav-links {
+                gap: 10px;
+            }
+
+            .btn {
+                padding: 11px 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="container navbar">
+
+        <a href="#" class="logo">
+            WAQAR<span>.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<header class="hero">
+
+    <div class="container">
+
+        <div class="availability">
+            ● Open to Professional Opportunities
+        </div>
+
+        <h1>
+            Hi, I'm <span>Waqar<br>Ul Hassan.</span>
+        </h1>
+
+        <h3>
+            IT Graduate | E-commerce Operations |
+            MIS & Administration
+        </h3>
+
+        <p>
+            An Information Technology graduate with
+            professional experience in restaurant operations,
+            e-commerce platform management, payment monitoring,
+            digital menu management and administrative coordination.
+
+            Experienced in managing Noon Food merchant operations,
+            maintaining online catalogues, updating product prices
+            and coordinating payment verification with management.
+
+            Interested in opportunities in MIS, E-commerce,
+            Administration and Business Operations.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+
+            <a href="#experience" class="btn btn-outline">
+                Explore Experience
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <div class="container">
+
+        <div class="section-label">
+            Introduction
+        </div>
+
+        <h2 class="section-title">
+            About Me
+        </h2>
+
+        <p class="description">
+
+            I'm Waqar Ul Hassan from Sialkot, Pakistan.
+            I hold a Bachelor of Science in Information Technology
+            from the University of Gujrat.
+
+            My professional background combines IT education
+            with practical business operations experience.
+
+            I currently work in the restaurant industry in
+            the UAE, where my responsibilities include cashier
+            operations, customer service, administrative support
+            and managing digital restaurant operations through
+            the Noon Food platform.
+
+            I have experience monitoring platform payments,
+            coordinating payment verification with the owner,
+            managing online food catalogues, updating prices
+            and creating product descriptions.
+
+            My career interests include MIS, E-commerce
+            Operations, Business Administration, Data Management
+            and IT Support.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <div class="section-label">
+            Professional Capabilities
+        </div>
+
+        <h2 class="section-title">
+            Skills & Technologies
+        </h2>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>Web Development</h3>
+
+                <div class="skill-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Bootstrap</span>
+                    <span>Laravel (Basic)</span>
+                    <span>WordPress (Basic)</span>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Programming & Database</h3>
+
+                <div class="skill-tags">
+                    <span>C</span>
+                    <span>C++</span>
+                    <span>SQL</span>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Office & Administration</h3>
+
+                <div class="skill-tags">
+                    <span>MS Office</span>
+                    <span>Data Entry</span>
+                    <span>Documentation</span>
+                    <span>Record Management</span>
+                    <span>Administrative Support</span>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>E-commerce & Digital Operations</h3>
+
+                <div class="skill-tags">
+                    <span>Noon Food Management</span>
+                    <span>Product Catalogue Management</span>
+                    <span>Menu Management</span>
+                    <span>Price Management</span>
+                    <span>Payment Monitoring</span>
+                    <span>Product Descriptions</span>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Restaurant Operations</h3>
+
+                <div class="skill-tags">
+                    <span>Cashier Operations</span>
+                    <span>Customer Service</span>
+                    <span>Order Coordination</span>
+                    <span>Daily Operations</span>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Professional Skills</h3>
+
+                <div class="skill-tags">
+                    <span>Communication</span>
+                    <span>Problem Solving</span>
+                    <span>Coordination</span>
+                    <span>Time Management</span>
+                    <span>Attention to Detail</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROFESSIONAL EXPERIENCE -->
+
+<section id="experience">
+
+    <div class="container">
+
+        <div class="section-label">
+            Career Journey
+        </div>
+
+        <h2 class="section-title">
+            Professional Experience
+        </h2>
+
+
+        <!-- NOON FOOD MANAGEMENT -->
+
+        <div class="card highlight" style="margin-bottom:22px;">
+
+            <div class="date">
+                E-commerce & Digital Operations | UAE
+            </div>
+
+            <h3>
+                Noon Food Platform Management
+            </h3>
+
+            <p>
+                Qaser Sialkot | Sharjah, United Arab Emirates
+            </p>
+
+            <ul>
+
+                <li>
+                    Manage the restaurant's Noon Food merchant
+                    application and online ordering catalogue.
+                </li>
+
+                <li>
+                    Monitor payments and settlements received
+                    from Noon Food and verify payment amounts
+                    with the business owner.
+                </li>
+
+                <li>
+                    Review and update food item prices according
+                    to management instructions.
+                </li>
+
+                <li>
+                    Upload, replace and maintain food product
+                    images displayed in the online catalogue.
+                </li>
+
+                <li>
+                    Add new food items to the digital menu with
+                    appropriate product names and descriptions.
+                </li>
+
+                <li>
+                    Maintain accurate product information,
+                    pricing and catalogue presentation.
+                </li>
+
+                <li>
+                    Coordinate platform-related changes to
+                    ensure correct information is displayed
+                    to online customers.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- RESTAURANT OPERATIONS -->
+
+        <div class="card" style="margin-bottom:22px;">
+
+            <div class="date">
+                Restaurant Operations | UAE
+            </div>
+
+            <h3>
+                Restaurant Cashier & Operations
+            </h3>
+
+            <p>
+                Restaurant Industry | Sharjah, United Arab Emirates
+            </p>
+
+            <ul>
+
+                <li>
+                    Handle daily cashier and counter operations.
+                </li>
+
+                <li>
+                    Process customer orders and payment transactions.
+                </li>
+
+                <li>
+                    Provide customer service and order coordination.
+                </li>
+
+                <li>
+                    Support restaurant staff in daily operations.
+                </li>
+
+                <li>
+                    Assist with operational and administrative activities.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- ADMINISTRATION -->
+
+        <div class="card">
+
+            <div class="date">
+                Administrative Experience
+            </div>
+
+            <h3>
+                Administrative Manager
+            </h3>
+
+            <p>
+                Qaser Sialkot | Restaurant & Sweets Business
+            </p>
+
+            <ul>
+
+                <li>
+                    Coordinate administrative and business activities.
+                </li>
+
+                <li>
+                    Support daily restaurant and branch operations.
+                </li>
+
+                <li>
+                    Assist with management coordination and
+                    operational reporting.
+                </li>
+
+                <li>
+                    Support customer service and business activities.
+                </li>
+
+            </ul>
+
+        </div>
+
+        <p class="description" style="margin-top:20px;font-size:12px;">
+            Note: Employment dates and detailed achievements
+            should be added after verification.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <div class="container">
+
+        <div class="section-label">
+            Academic Background
+        </div>
+
+        <h2 class="section-title">
+            Education
+        </h2>
+
+        <div class="grid">
+
+            <div class="card education-card">
+
+                <div class="date">
+                    2018 – 2022
+                </div>
+
+                <h3>
+                    Bachelor of Science in Information Technology
+                </h3>
+
+                <p>
+                    University of Gujrat
+                </p>
+
+                <p>
+                    CGPA: 3.31
+                </p>
+
+            </div>
+
+
+            <div class="card education-card">
+
+                <div class="date">
+                    2016 – 2018
+                </div>
+
+                <h3>
+                    Intermediate (ICS)
+                </h3>
+
+                <p>
+                    Gujranwala Board
+                </p>
+
+                <p>
+                    First Division
+                </p>
+
+            </div>
+
+
+            <div class="card education-card">
+
+                <div class="date">
+                    2014 – 2016
+                </div>
+
+                <h3>
+                    Matriculation
+                </h3>
+
+                <p>
+                    Gujranwala Board
+                </p>
+
+                <p>
+                    First Division
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+    <div class="container">
+
+        <div class="section-label">
+            Professional Development
+        </div>
+
+        <h2 class="section-title">
+            Courses & Certifications
+        </h2>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>
+                    Fundamentals of Digital Marketing
+                </h3>
+
+                <p>
+                    Google / IAB Europe / The Open University
+                </p>
+
+                <p>
+                    September 2020
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    National Financial Literacy Program for Youth
+                </h3>
+
+                <p>
+                    National Institute of Banking and Finance
+                    (State Bank of Pakistan)
+                </p>
+
+                <p>
+                    July 2020
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LANGUAGES -->
+
+<section id="languages">
+
+    <div class="container">
+
+        <div class="section-label">
+            Communication
+        </div>
+
+        <h2 class="section-title">
+            Languages
+        </h2>
+
+        <div class="skill-tags">
+
+            <span>Urdu</span>
+            <span>English</span>
+            <span>Punjabi</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+    <div class="container">
+
+        <div class="section-label">
+            Get In Touch
+        </div>
+
+        <h2 class="section-title">
+            Let's Connect
+        </h2>
+
+        <p>
+            Interested in professional opportunities,
+            collaboration or business discussions?
+            Feel free to contact me.
+        </p>
+
+        <div class="buttons" style="justify-content:center;">
+
+            <a
+                href="mailto:waqarmk1998@gmail.com"
+                class="btn"
+            >
+                Send Email
+            </a>
+
+            <a
+                href="tel:+923227252523"
+                class="btn btn-outline"
+            >
+                Call Me
+            </a>
+
+        </div>
+
+        <div class="contact-details">
+
+            <p>
+                Location: Sialkot, Punjab, Pakistan
+            </p>
+
+            <p>
+                Phone:
+                <a href="tel:+923227252523">
+                    +92 322 7252523
+                </a>
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:waqarmk1998@gmail.com">
+                    waqarmk1998@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Waqar Ul Hassan.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Designed & Developed with HTML5 and CSS3.
+    </p>
+
+</footer>
+
+</body>
+</html>
